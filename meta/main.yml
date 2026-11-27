@@ -1,0 +1,14 @@
+---
+galaxy_info:
+  role_name: role_docker
+  author: Petaki224
+  description: Installeert Docker en Docker Compose op Ubuntu (lab 6 IaC)
+  license: MIT
+  min_ansible_version: "2.16"
+  platforms:
+    - name: Ubuntu
+      versions:
+        - noble
+  galaxy_tags:
+    - docker
+dependencies: []

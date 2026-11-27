@@ -1,0 +1,14 @@
+---
+- name: Installeer Docker en Docker Compose
+  ansible.builtin.apt:
+    name:
+      - docker.io
+      - docker-compose-v2
+    state: present
+    update_cache: true
+
+- name: Start en enable Docker
+  ansible.builtin.service:
+    name: docker
+    state: started
+    enabled: true
